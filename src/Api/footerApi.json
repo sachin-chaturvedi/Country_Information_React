@@ -1,0 +1,20 @@
+[
+      {
+        "id": 1,
+        "icon": "🏢",
+        "title": "Company",
+        "detail": "Learn more about our company, team, and career opportunities."
+      },
+      {
+        "id": 2,
+        "icon": "📞",
+        "title": "Support",
+        "detail": "Get help through our Help Center, FAQs, or contact us directly."
+      },
+      {
+        "id": 3,
+        "icon": "⚖️",
+        "title": "Legal",
+        "detail": "Read our Privacy Policy, Terms of Service, and Cookie Policy."
+      }
+    ]
